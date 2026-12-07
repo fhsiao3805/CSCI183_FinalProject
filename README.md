@@ -1,6 +1,6 @@
 # CSCI183_FinalProject
 
-## Setup
+## Reproducibility
 
 ### 1. Clone the repository
 
@@ -58,3 +58,14 @@ When you are done, leave the virtual environment with:
 ```bash
 deactivate
 ```
+
+### 6. Data and Sources
+
+Dataset:
+- U.S. Department of Education, College Scorecard (https://collegescorecard.ed.gov/data/)
+- File: MERGED2024_25_PP.csv
+
+Libraries:
+
+- pandas, NumPy, Matplotlib and scikit-learn (https://scikit-learn.org/)
+
